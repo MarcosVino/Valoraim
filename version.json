@@ -1,0 +1,12 @@
+{
+  "version": "1.0.0",
+  "releasedAt": "2026-12-13",
+  "size": "241 MB",
+  "downloadUrl": "https://github.com/MarcosVino/Valoraim/releases/latest/download/Valoraim.exe",
+  "notes": [
+    "Executável portátil leve (241 MB) com download automático sob demanda de mapas e skins",
+    "Motor 3D multi-thread otimizado para 300+ FPS e baixo input lag",
+    "Ranking Global e Regional (BR, LATAM, NA, EU, APAC) com ícones oficiais de elo",
+    "Calculadora de eDPI ao vivo, Meta Diária e Atualizador Automático"
+  ]
+}
